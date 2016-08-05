@@ -42,6 +42,6 @@ If you make a cards the same way as you would make a story then you’ve got thi
 
 > TIP: One nice thing about stories that isn’t often adopted with Trello is that stories have a consistent syntax. Feel free to abandon the typical user-focused story titles if that’s not your jam but it does make life better to have a style guide for issue titles!
 
-### Sprints -> Milestones
+### Sprints -> List
 
-Unfortunately, GitHub doesn’t have sprints. Instead, if you want to group a set of issues together you have to use milestones. Luckily, milestones on GitHub have start and end dates, so they can be a surrogate for sprints since they fulfill the requirement of having due dates and allowing you to group issues together.
+Unfortunately, Trello doesn’t have sprints. Instead, if you want to group a set of cards together you have to use lists. You can specify start and end dates in the title of a list. There's no surrogate for sprints due to it.
