@@ -1,3 +1,6 @@
+# Our Projects
+* Common: https://trello.com/b/g3a0t0Qm
+
 We're using Trello as a project management system, although Trello doesn’t have many of the features that you’d normally want in a project management system, you can still use Trello to create a lightweight Agile workflow. All it takes is a bit of finesse and some self imposed structure.
 
 # Agile Components
@@ -26,5 +29,19 @@ The global backlog is a prioritized list of work (stories) that has not been sch
 
 Now that we’ve laid out the Agile components, here’s how you can implement them in Trello.
 
-# Our Projects
-* Common: https://trello.com/b/g3a0t0Qm
+Agile | Trello
+--- | ---
+Stories | Cards
+Sprint | Each list other than "Backlog" and "In Progress"
+Global Backlog | "Backlog" List
+Sprint Backlog | Items in Sprint, not marked as "Done (a label)"
+
+### Stories -> Cards
+
+If you make a cards the same way as you would make a story then you’ve got this one in the bag.
+
+> TIP: One nice thing about stories that isn’t often adopted with Trello is that stories have a consistent syntax. Feel free to abandon the typical user-focused story titles if that’s not your jam but it does make life better to have a style guide for issue titles!
+
+### Sprints -> Milestones
+
+Unfortunately, GitHub doesn’t have sprints. Instead, if you want to group a set of issues together you have to use milestones. Luckily, milestones on GitHub have start and end dates, so they can be a surrogate for sprints since they fulfill the requirement of having due dates and allowing you to group issues together.
