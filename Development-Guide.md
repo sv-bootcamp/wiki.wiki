@@ -11,7 +11,7 @@
 * Code Style: [ESLint](http://eslint.org/)
 * Build: [Gulp](http://gulpjs.com/)
 
-## Style Guids
+## Style Guides
 * ES6 (Javascript): <https://github.com/airbnb/javascript>
 * React: <https://github.com/airbnb/javascript/tree/master/react>
 
