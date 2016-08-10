@@ -53,7 +53,7 @@ Configurations should be json files under /config directory. e.g. /config/common
 ## Getting Started
 * node init
 * node --save babel-code express gulp react redux redux-thunk 
-* node --save-dep babel-cli enzyme eslint nodemon tape 
+* node --save-dev babel-cli enzyme eslint nodemon tape 
 ...
 
 ## Deployment
