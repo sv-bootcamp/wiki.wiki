@@ -1,0 +1,29 @@
+Yoda is a mentoring service for young professionals in tech wishing to reach out to mentors (and vice versa). 
+
+# Eng Design
+[(Rolling) Engineering Design Doc](https://docs.google.com/document/d/1AuKgsgIaCeUJ2UFU39RvZ1mUbVX-EU9DbApx8jW8q8I/edit)
+
+# API comparison
+[Facebook vs LinkedIn API](https://docs.google.com/document/d/17P2Rl_ub_im-FJ7Wr09TKBqMgaj8JF_Vhb-ifILLJEM/edit)
+
+# Members
+
+Design:
+김선하 (Associate PM)
+이윤지
+
+Frontend Eng: 
+김다빈
+김민규
+박성민
+김현찬
+
+Backend Eng:
+임동주
+이양우
+권경아
+조사라
+
+
+Leads:
+김정은(Design), 김동현(Eng), 유호현(Eng), 박기상(PM)
