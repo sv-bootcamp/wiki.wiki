@@ -6,6 +6,8 @@ Yoda is a mentoring service for young professionals in tech wishing to reach out
 # API comparison
 [Facebook vs LinkedIn API](https://docs.google.com/document/d/17P2Rl_ub_im-FJ7Wr09TKBqMgaj8JF_Vhb-ifILLJEM/edit)
 
+# API restriction
+[Developer Program Transition Guide[LinkedIn]](https://developer.linkedin.com/support/developer-program-transition)
 # Members
 
 Design:
