@@ -12,18 +12,26 @@ Yoda is a mentoring service for young professionals in tech wishing to reach out
 
 Design:
 김선하 (Associate PM)
+
 이윤지
 
-Frontend Eng: 
+Frontend Eng:
+박성민 (Frontend TL)
+
 김다빈
+
 김민규
-박성민
+
 김현찬
 
+
 Backend Eng:
-임동주
+임동주 (Backend TL)
+
 이양우
+
 권경아
+
 조사라
 
 
