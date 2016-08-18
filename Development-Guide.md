@@ -9,7 +9,7 @@
 * React Unit Test: [Enzyme](https://github.com/airbnb/enzyme)
 * Test Coverage: [Istanbul](https://github.com/gotwarlost/istanbul)
 * Code Style: [ESLint](http://eslint.org/)
-* Build: [Gulp](http://gulpjs.com/)
+* Build: [Gulp](http://gulpjs.com/) [Webpack](https://webpack.github.io/)
 
 ## Style Guides
 * ES6 (Javascript): <https://github.com/airbnb/javascript>
