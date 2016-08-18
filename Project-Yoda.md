@@ -12,7 +12,7 @@ Yoda is a mentoring service for young professionals in tech wishing to reach out
 * [AWS Info](https://docs.google.com/document/d/1aceyLyWYhUXJcyHtbFGHcXh5D5GKGus-rTVwA5qPPsU/edit?usp=sharing)
 * [MongoDB Design](https://docs.google.com/document/d/1CxpKWbYsfDRQ1-Ikpkm_4cAVx2EgrDtF3aCf-zWS88c/edit?usp=sharing)
 * [Development Environment setup](https://docs.google.com/document/d/1UdnZFT_74LQ8WOh23Z-dkhtINX6eQwbtuObv_BVJCXU/edit?usp=sharing)
-[Protocol Definition](https://docs.google.com/document/d/1epgFr1ijsEK6yOnCPv2y_cuE0xDGTl7oV-0tpUXVR0o/edit?usp=sharing)
+* [Protocol Definition](https://docs.google.com/document/d/1epgFr1ijsEK6yOnCPv2y_cuE0xDGTl7oV-0tpUXVR0o/edit?usp=sharing)
 
 # Members
 
