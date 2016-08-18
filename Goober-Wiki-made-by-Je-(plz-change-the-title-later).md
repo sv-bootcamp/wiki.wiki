@@ -3,6 +3,7 @@
 * Je made this demo while learning Google Maps API. you can see the source here: https://github.com/ochanje210/Random-Google-map
 
 ## Other apps using GoogleMaps API
-### FIRST
-* HELLO
-### SECOND
+### http://tweetedtrips.com/
+* found a website which is ur tweets can be drawn on a map similar to our ideas but there is some definite differences for this one u need to enter ur twitter id and it automatically tracks ur last 50 tweets and displaying them on the map for us, we will do other way; we will look for their tweets but not like they have to put their twitter id
+
+
