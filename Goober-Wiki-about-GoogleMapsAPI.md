@@ -1,3 +1,5 @@
+## Intro
+Here, Goobers will share useful information regarding Google Maps API. ![](http://logonoid.com/images/google-maps-logo.png)
 ## Demo
 ### random color google map
 * http://52.207.183.171:8081/index.htm
