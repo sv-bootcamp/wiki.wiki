@@ -3,7 +3,9 @@ Here, Goobers will share useful information regarding our project and Google Map
 ## Demo
 ### random color google map
 * http://52.207.183.171:8081/index.htm
-** [Je](https://github.com/ochanje210) made this demo while learning Google Maps API. you can see the source here: https://github.com/ochanje210/Random-Google-map
+* http://52.5.108.96:8081/index.htm
+    
+   You can see the source here: https://github.com/ochanje210/Random-Google-map
 
 ## Tutorials
 ### https://www.udacity.com/course/google-maps-apis--ud864
