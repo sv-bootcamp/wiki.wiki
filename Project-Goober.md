@@ -1,5 +1,10 @@
 Goober is a trip information service showing user's post on the map.
 
+# Backend
+
+## Database
+### [A Comparison of Databases for the first MVP](https://docs.google.com/document/d/1-P0JaG0YviWaD7dbHc3453318PoPlIgmYFLq7oJmI7s/edit?usp=sharing)
+
 # Members
 
 ## Design
