@@ -1,4 +1,4 @@
-# REST API with Swagger in Nodejs
+# Swagger in Nodejs
 
 ## REST API
 
