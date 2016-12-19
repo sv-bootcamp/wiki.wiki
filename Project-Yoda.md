@@ -25,7 +25,7 @@ Design:
 
 이윤지
 
-Frontend Eng:
+Frontend Eng:<br>
 박성민
 
 김다빈
@@ -35,7 +35,7 @@ Frontend Eng:
 김현찬
 
 
-Backend Eng:
+Backend Eng:<br>
 임동주
 
 이양우
