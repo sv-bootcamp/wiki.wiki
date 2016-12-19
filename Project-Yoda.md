@@ -26,7 +26,7 @@ Design:
 이윤지
 
 Frontend Eng:
-박성민 (Frontend TL, August rotation)
+박성민
 
 김다빈
 
@@ -36,7 +36,7 @@ Frontend Eng:
 
 
 Backend Eng:
-임동주 (Backend TL, August rotation)
+임동주
 
 이양우
 
